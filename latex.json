@@ -1,0 +1,78 @@
+{
+	// Place your snippets for latex here. Each snippet is defined under a snippet name and has a prefix, body and 
+	// description. The prefix is what is used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. Placeholders with the 
+	// same ids are connected.
+	// Example:
+	// "Print to console": {
+	// 	"prefix": "log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": "Log output to console"
+	// }
+	"latex-cpp": {
+		"prefix": "cpp",
+		"body": [
+			"\\begin{cpp}",
+			"$1",
+			"\\end{cpp}"
+		],
+		"description": "quick input cpp block"
+	},
+	"latex-cpp-nolines": {
+		"prefix": "cpp-nolines",
+		"body": [
+			"\\begin{cpp-nolines}",
+			"$1",
+			"\\end{cpp-nolines}"
+		],
+		"description": "quick input cpp-nolines block"
+	},
+	"latex-asm": {
+		"prefix": "asm",
+		"body": [
+			"\\begin{asm}",
+			"$1",
+			"\\end{asm}"
+		],
+		"description": "quick input asm block"
+	},
+	"latex-asm-nolines": {
+		"prefix": "asm-nolines",
+		"body": [
+			"\\begin{asm-nolines}",
+			"$1",
+			"\\end{asm-nolines}"
+		],
+		"description": "quick input asm-nolines block"
+	},
+	"latex-figure": {
+		"prefix": "figure",
+		"body": [
+			"\\begin{figure}[ht]\\centering",
+			"    \\includegraphics[width=0.5\\textwidth]{$1}",
+			"    \\caption{$2}",
+			"    \\label{$3}",
+			"\\end{figure}"
+		],
+		"description": "quick input figure block"
+	},
+	"latex-table": {
+		"prefix": "table",
+		"body":[
+			"\\rowcolors{2}{taoyao}{yingying}",
+			"\\noindent\\begin{tabular}{ |p{5cm}|p{5cm}|p{5cm}|  }",
+			"    %\\hline\\multicolumn{3}{|c|}{表格信息} \\\\\\",
+			"    \\hline\\rowcolor{yangfei}",
+			"    表头1& 表头2 &表头3 \\\\\\",
+			"    \\hline",
+			"    元素1 & 元素2 & 元素3 \\\\\\",
+			"    元素4 & 元素5 & 元素6 \\\\\\",
+			"    \\hline",
+			"\\end{tabular}"
+		]
+	}
+	
+}

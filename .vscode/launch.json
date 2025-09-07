@@ -1,0 +1,89 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            // $ g++ -std=c++17 -g -O0 ./cpp_test.cpp -o test
+            "name": "test",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceRoot}/test",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceRoot}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "environment-cd": "${workspaceRoot}",
+                    "description": "location of source files",
+                    "text": "set directories ${workspaceRoot}",
+                    "ignoreFailures": true
+                }
+            ],
+            "miDebuggerPath": "/usr/bin/gdb",
+        },
+        {
+            // $ g++ -std=c++17 -g -O0 ./main.cpp book_manager.cpp book_manager.h -o book_store
+            "name": "book_store",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceRoot}/book_store",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceRoot}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "environment-cd": "${workspaceRoot}",
+                    "description": "location of source files",
+                    "text": "set directories ${workspaceRoot}",
+                    "ignoreFailures": true
+                }
+            ],
+            "miDebuggerPath": "/usr/bin/gdb",
+        },
+        {
+            // $ g++ -std=c++11 -g -O0 main.cpp utils.h Customer_Managerment.cpp Customer_Managerment.h -o manager
+            "name": "Customer_Managerment",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceRoot}/manager",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceRoot}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "environment-cd": "${workspaceRoot}",
+                    "description": "location of source files",
+                    "text": "set directories ${workspaceRoot}",
+                    "ignoreFailures": true
+                }
+            ],
+            "miDebuggerPath": "/usr/bin/gdb",
+        },
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "googletest.failed",
+                "settings": {
+                    "foreground": "#f00"
+                }
+            },
+            {
+                "scope": "googletest.passed",
+                "settings": {
+                    "foreground": "#0f0"
+                }
+            },
+            {
+                "scope": "googletest.run",
+                "settings": {
+                    "foreground": "#0f0"
+                }
+            }
+        ]
+    },
+    "latex-workshop.latex.tools":
+    [
+        {
+            "name": "xelatex",
+            "command": "xelatex",
+            "args":
+            [
+                "-synctex=1",
+                "-interaction=nonstopmode",
+
+                "-file-line-error",
+                "%DOCFILE%"
+            ]
+        },
+        {
+            "name": "pdflatex",
+            "command": "pdflatex",
+            "args":
+            [
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "%DOCFILE%"
+            ]
+        },
+        {
+            "name": "bibtex",
+            "command": "bibtex",
+            "args": [
+                "%DOCFILE%"
+            ]
+        }
+    ],
+    "latex-workshop.latex.autoClean.run": "onBuilt",//这个其实可要可不要.
+    "latex-workshop.latex.clean.fileTypes": [//事实上写个makefile直接make clean就好了
+        "*.aux", //而且万一编译错误的话这些文件都会被清除，log文件里面的报错信息也没了
+        "*.bbl",
+        "*.blg",
+        "*.idx",
+        "*.ind",
+        "*.lof",
+        "*.lot",
+        "*.out",
+        "*.toc",
+        "*.acn",
+        "*.acr",
+        "*.alg",
+        "*.glg",
+        "*.glo",
+        "*.gls",
+        "*.ist",
+        "*.fls",
+        "*.log",
+        "*.fdb_latexmk"
+    ],
+    "latex-workshop.latex.outDir":"%DIR%",
+    "latex-workshop.view.pdf.viewer":"external",
+    "latex-workshop.view.pdf.external.viewer.command": "okular",//其它linux下的阅读器配置方案请参考我所贴出的链接
+    "latex-workshop.view.pdf.external.viewer.args": //千万不要以为就是改一两个参数的事，不同pdf阅读器配置方法不同
+    [
+        "--unique",
+        "%PDF%"
+    ],
+    "latex-workshop.view.pdf.external.synctex.command": "okular",
+    "latex-workshop.view.pdf.external.synctex.args": [
+        "--unique",
+        "%PDF%#src:%LINE%%TEX%"
+    ],
+}
